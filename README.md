@@ -68,6 +68,7 @@ Both formats can sit in the same file. Anything the parser does not recognise is
 | `index.html` | The whole application: HTML, CSS and JavaScript in one file, demo log included |
 | `sample.log` | The demo log, also downloadable from the page |
 | `gen-sample.py` | The script that generated `sample.log`, with the attack timetable and the expected numbers in it |
+| `screenshot.png` | The app after loading the demo log |
 | `README.md` | This file |
 
 ## Notes and limits
