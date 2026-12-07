@@ -6,6 +6,8 @@ One HTML file. No frameworks, no build step, no server, no network calls. Everyt
 
 **Live:** https://yousef220.github.io/log-analyzer/
 
+![Log Analyzer: summary and timeline after loading the demo log](screenshot.png)
+
 ## What the page shows
 
 | Section | What it answers |
