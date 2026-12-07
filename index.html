@@ -1486,7 +1486,7 @@ Dec  3 15:11:31 web-01 sshd[2703]: pam_unix(sshd:session): session opened for us
   function renderStats(res) {
     var errRate = res.web ? (res.errors / res.web * 100) : 0;
     var cards = [
-      ['Events read', num(res.events), 'blue'],
+      ['Events read', num(res.events.length), 'blue'],
       ['Failed logins', num(res.failed), 'red'],
       ['Brute-force bursts', num(res.bursts.length), res.bursts.length ? 'red' : 'green'],
       ['Source IPs', num(res.ips.length), 'blue'],
@@ -1536,7 +1536,7 @@ Dec  3 15:11:31 web-01 sshd[2703]: pam_unix(sshd:session): session opened for us
     }
 
     svg.innerHTML = out.join('');
-    $('chartNote').textContent = 'From ' + T(res.first) + ' to ' + T(res.last) + ' · ' + num(res.events) +
+    $('chartNote').textContent = 'From ' + T(res.first) + ' to ' + T(res.last) + ' · ' + num(res.events.length) +
       ' events · one bar every ' + (b.step >= 3600e3 ? (b.step / 3600e3) + ' hour' : (b.step / 60e3) + ' minutes') + '.';
   }
 
