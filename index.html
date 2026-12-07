@@ -43,7 +43,7 @@ label.f{color:var(--mut);font-size:13px;display:flex;align-items:center;gap:7px}
 .verdict.ok{background:rgba(74,222,128,.08);border-color:var(--ok);color:#d8ffe6}
 .verdict .big{font-size:26px;font-weight:800;line-height:1}
 .verdict small{display:block;font-weight:400;font-size:13px;color:var(--mut);margin-top:4px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 .stat{background:#030b21;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 .stat b{display:block;font-size:27px;font-weight:800;color:#fff;line-height:1.15}
 .stat span{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.4px}
@@ -66,6 +66,7 @@ td.mono,.mono{font-family:ui-monospace,Consolas,monospace;font-size:12.5px}
 #chip button{background:none;border:0;color:var(--ac);cursor:pointer;font-size:15px;line-height:1;padding:2px 6px}
 footer{color:var(--mut);text-align:center;font-size:12.5px;padding:24px 16px;border-top:1px solid var(--line)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){header{padding:12px 14px}header h1{font-size:21px}nav{margin-left:0;width:100%}main{padding:14px 10px 40px}.card{padding:13px}.stat b{font-size:22px}th,td{padding:6px 5px;font-size:12px}}
 </style></head>
 <body>
