@@ -1,0 +1,143 @@
+{
+ "total_lines": 1127,
+ "skipped": 0,
+ "events": 1127,
+ "failed_logins": 85,
+ "auth_failures": 60,
+ "web_401": 25,
+ "successful_logins": 7,
+ "distinct_ips": 13,
+ "requests": 1039,
+ "errors_4xx5xx": 127,
+ "first": "2026-12-01T08:00:44+02:00",
+ "last": "2026-12-03T18:58:55+02:00",
+ "bursts": [
+  {
+   "ip": "198.51.100.23",
+   "attempts": 38,
+   "start": "2026-12-02T03:14:02+02:00",
+   "end": "2026-12-02T03:17:51+02:00",
+   "users": [
+    "admin",
+    "oracle",
+    "postgres",
+    "root",
+    "test",
+    "ubuntu"
+   ],
+   "success_at": "2026-12-02T03:21:07+02:00"
+  },
+  {
+   "ip": "45.148.10.77",
+   "attempts": 25,
+   "start": "2026-12-03T02:40:05+02:00",
+   "end": "2026-12-03T02:43:21+02:00",
+   "users": [],
+   "success_at": null
+  },
+  {
+   "ip": "203.0.113.45",
+   "attempts": 14,
+   "start": "2026-12-03T11:02:10+02:00",
+   "end": "2026-12-03T11:04:28+02:00",
+   "users": [
+    "admin"
+   ],
+   "success_at": null
+  }
+ ],
+ "top_ips_by_requests": [
+  [
+   "156.203.44.19",
+   {
+    "events": 221,
+    "requests": 221,
+    "fails": 0,
+    "oks": 0
+   }
+  ],
+  [
+   "41.33.12.5",
+   {
+    "events": 214,
+    "requests": 214,
+    "fails": 0,
+    "oks": 0
+   }
+  ],
+  [
+   "102.40.7.3",
+   {
+    "events": 155,
+    "requests": 155,
+    "fails": 0,
+    "oks": 0
+   }
+  ],
+  [
+   "41.33.12.88",
+   {
+    "events": 139,
+    "requests": 139,
+    "fails": 0,
+    "oks": 0
+   }
+  ],
+  [
+   "41.32.99.201",
+   {
+    "events": 131,
+    "requests": 131,
+    "fails": 0,
+    "oks": 0
+   }
+  ]
+ ],
+ "top_ips_by_fails": [
+  [
+   "198.51.100.23",
+   {
+    "events": 51,
+    "requests": 0,
+    "fails": 38,
+    "oks": 1
+   }
+  ],
+  [
+   "45.148.10.77",
+   {
+    "events": 31,
+    "requests": 31,
+    "fails": 25,
+    "oks": 0
+   }
+  ],
+  [
+   "203.0.113.45",
+   {
+    "events": 14,
+    "requests": 0,
+    "fails": 14,
+    "oks": 0
+   }
+  ],
+  [
+   "192.0.2.99",
+   {
+    "events": 6,
+    "requests": 0,
+    "fails": 6,
+    "oks": 0
+   }
+  ],
+  [
+   "10.0.0.22",
+   {
+    "events": 5,
+    "requests": 0,
+    "fails": 2,
+    "oks": 3
+   }
+  ]
+ ]
+}
